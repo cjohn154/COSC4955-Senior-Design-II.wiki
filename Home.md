@@ -76,4 +76,6 @@ _Plan:_ Continue development of Windows proof of concept and social media manage
 
 _Per Team Member Action Items:_ See above.
 
+_Bi-Weekly Standup:_ https://flipgrid.com/9407b5
+
 -----
