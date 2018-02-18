@@ -65,7 +65,7 @@ _Per Team Member Action Items:_ See above.
 
 _Name:_ Corey Johnson
 
-_Hours Worked:_ 20 Hours working on social media promotion and making proof of concept application on Windows devices. Doing research on comparable research for meeting with Microsoft next week.
+_Hours Worked:_ 20 Hours working on social media promotion and making proof of concept application on Windows devices. Doing research on comparable research for meeting with a large technology partner next week.
 
 **Meeting Minutes 4:** 
 
@@ -79,3 +79,22 @@ _Per Team Member Action Items:_ See above.
 _Bi-Weekly Standup:_ https://flipgrid.com/9407b5
 
 -----
+
+ ## 2/18/2018
+
+**Time Sheet 5:** 
+
+_Name:_ Corey Johnson
+
+_Hours Worked:_ 15 Hours working on social media promotion and making proof of concept application on Windows device. Had meeting with bar
+
+**Meeting Minutes 5:** 
+
+_Who Was There:_ Corey
+
+_Agenda For The Meeting:_ Continue to determine the proper way to port the assistive technology to Windows. Continue efforts to launch crowdfunding campaign. We had a fantastic meeting with the large technology partner and have sent them additional materials related to our work
+_Plan:_ Continue development of Windows proof of concept and social media management. Answer any questions and continue to work with the large technology partner. Preparing materials for campaign launch such as press releases.
+
+_Per Team Member Action Items:_ See above.
+
+------
