@@ -98,3 +98,26 @@ _Plan:_ Continue development of Windows proof of concept and social media manage
 _Per Team Member Action Items:_ See above.
 
 ------
+
+## 2/25/2018
+
+**Time Sheet 6:** 
+
+_Name:_ Corey Johnson
+
+_Hours Worked:_ 35 Hours working on social media promotion. Went to Intellectual Property conference and preparing for launch of crowdfunding campaign.
+
+**Meeting Minutes 6:** 
+
+_Who Was There:_ Corey and team
+
+_Agenda For The Meeting:_ Continue to determine the proper way to port the assistive technology to Windows. Continue efforts to launch crowdfunding campaign. Looking at packaging for the product and continuing to contact 
+partnering organizations to donate certain perks to.
+
+_Plan:_ Launch of Crowdfunding campaign on March 1st. 
+
+_Per Team Member Action Items:_ See above.
+
+_Bi-Weekly Standup:_ https://flipgrid.com/9913a1
+
+------
