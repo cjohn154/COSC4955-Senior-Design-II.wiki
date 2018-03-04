@@ -121,3 +121,25 @@ _Per Team Member Action Items:_ See above.
 _Bi-Weekly Standup:_ https://flipgrid.com/9913a1
 
 ------
+
+
+## 3/4/2018
+
+**Time Sheet 7:** 
+
+_Name:_ Corey Johnson
+
+_Hours Worked:_ 30 Hours working on social media promotion. Launched crowdfunding campaign on Thursday. Contacting press to get coverage for the campaign. Have a meeting with a large partnering organization on Monday.
+
+**Meeting Minutes 7:** 
+
+_Who Was There:_ Corey and team
+
+_Agenda For The Meeting:_ Looking at packaging for the product and continuing to contact 
+partnering organizations to donate certain perks to. Meeting with large partnering organization on Monday
+
+_Plan:_ Continue support of crowdfunding campaign and looking how to fulfill requirments.
+
+_Per Team Member Action Items:_ See above.
+
+------
