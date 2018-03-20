@@ -142,4 +142,27 @@ _Plan:_ Continue support of crowdfunding campaign and looking how to fulfill req
 
 _Per Team Member Action Items:_ See above.
 
+_Bi-Weekly Standup:_ https://flipgrid.com/aca1cc
+
+------
+
+
+## 3/18/2018
+
+**Time Sheet 8:** 
+
+_Name:_ Corey Johnson
+
+_Hours Worked:_ 30 Hours working on social media promotion. Developed an advertising plan. Contacting press to get coverage for the campaign. Continue looking for key persons to contact to get promotion on the campaign. Partnered with the Micheal J. Fox Foundation through Team Fox to donate 10% of proceeds to Parkinson's research.
+
+**Meeting Minutes 8:** 
+
+_Who Was There:_ Corey and team
+
+_Agenda For The Meeting:_ Refine advertising campaign and continue to look for partners to give styluses to
+
+_Plan:_ Continue support of crowdfunding campaign and work getting software and hardware ready for shipment
+
+_Per Team Member Action Items:_ See above.
+
 ------
