@@ -166,3 +166,44 @@ _Plan:_ Continue support of crowdfunding campaign and work getting software and 
 _Per Team Member Action Items:_ See above.
 
 ------
+
+## 3/25/2018
+
+**Time Sheet 9:** 
+
+_Name:_ Corey Johnson
+
+_Hours Worked:_ 30 Hours working on advertising and resolving late stage software development concerns
+
+**Meeting Minutes 9:** 
+
+_Who Was There:_ Corey and team
+
+_Agenda For The Meeting:_ Refine advertising campaign and find out software concerns
+
+_Plan:_ Continue support of crowdfunding campaign and work getting software and hardware ready for shipment
+
+_Per Team Member Action Items:_ See above.
+
+_Bi-Weekly Standup:_ https://flipgrid.com/d1aa29
+------
+
+## 4/1/2018
+
+**Time Sheet 10:** 
+
+_Name:_ Corey Johnson
+
+_Hours Worked:_ 30 Hours working on advertising and resolving late stage software development concerns
+
+**Meeting Minutes 10:** 
+
+_Who Was There:_ Corey and team
+
+_Agenda For The Meeting:_ Refine advertising campaign and find out software concerns. Determine if further advertising is needed
+
+_Plan:_ Continue support of crowdfunding campaign and work getting software and hardware ready for shipment. Analyze if further advertising is valuable from a cost-benefit perspective.
+
+_Per Team Member Action Items:_ See above.
+
+------
