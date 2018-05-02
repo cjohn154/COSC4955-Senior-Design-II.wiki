@@ -215,7 +215,7 @@ _Name:_ Corey Johnson
 
 _Hours Worked:_ 30 Hours working on advertising and resolving late stage software development concerns.  Looking at setting up online store to sell products directly after campaign ends.
 
-**Meeting Minutes 9:** 
+**Meeting Minutes 11:** 
 
 _Who Was There:_ Corey and team
 
@@ -237,11 +237,53 @@ _Name:_ Corey Johnson
 
 _Hours Worked:_ 30 Hours resolving late stage software development concerns.  Looking at setting up online store to sell products directly after campaign ends.
 
-**Meeting Minutes 9:** 
+**Meeting Minutes 12:** 
 
 _Who Was There:_ Corey and team
 
 _Agenda For The Meeting:_ Decide where to go after the crowdfunding campaign ended and where to go in the future.
+
+_Plan:_ Continue work getting software and hardware ready for shipment and evaluate options for revenue generation
+
+_Per Team Member Action Items:_ See above.
+
+------
+
+## 4/22/2018
+
+**Time Sheet 13:** 
+
+_Name:_ Corey Johnson
+
+_Hours Worked:_ 30 Hours working on resolving late stage software development concerns.  
+
+**Meeting Minutes 13:** 
+
+_Who Was There:_ Corey and team
+
+_Agenda For The Meeting:_ Plan finishing steps of this phase of the project
+
+_Plan:_ Continue work getting software and hardware ready for shipment and evaluate options for revenue generation
+
+_Per Team Member Action Items:_ See above.
+
+_Bi-Weekly Standup:_ https://flipgrid.com/0bbdf1
+
+------
+
+## 4/29/2018
+
+**Time Sheet 14:** 
+
+_Name:_ Corey Johnson
+
+_Hours Worked:_ 5
+
+**Meeting Minutes 14:** 
+
+_Who Was There:_ Corey and team
+
+_Agenda For The Meeting:_ Last Meeting
 
 _Plan:_ Continue work getting software and hardware ready for shipment and evaluate options for revenue generation
 
